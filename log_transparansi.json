@@ -1,0 +1,59 @@
+{
+  "waktu_eksekusi": "2026-12-17T05:53:43.766837",
+  "seed": 42,
+  "langkah": [
+    {
+      "pesan": "Data sintetis dibuat",
+      "jumlah": 1000
+    },
+    {
+      "pesan": "Audit A_sebelum (pakai gender)",
+      "model": "A_sebelum (pakai gender)",
+      "selection_rate_L": 0.613,
+      "selection_rate_P": 0.367,
+      "demographic_parity_diff": 0.246,
+      "disparate_impact": 0.599,
+      "lolos_aturan_4per5": false,
+      "akurasi_vs_merit": 0.85
+    },
+    {
+      "pesan": "Audit B1_hapus_gender",
+      "model": "B1_hapus_gender",
+      "selection_rate_L": 0.444,
+      "selection_rate_P": 0.513,
+      "demographic_parity_diff": -0.069,
+      "disparate_impact": 1.156,
+      "lolos_aturan_4per5": true,
+      "akurasi_vs_merit": 0.973
+    },
+    {
+      "pesan": "Audit B2_hapus_gender+ambang_adil",
+      "model": "B2_hapus_gender+ambang_adil",
+      "selection_rate_L": 0.479,
+      "selection_rate_P": 0.481,
+      "demographic_parity_diff": -0.002,
+      "disparate_impact": 1.004,
+      "lolos_aturan_4per5": true,
+      "akurasi_vs_merit": 0.967
+    },
+    {
+      "pesan": "Ambang per kelompok",
+      "ambang": {
+        "L": 0.41957574764042055,
+        "P": 0.5587506353855375
+      }
+    },
+    {
+      "pesan": "PII terdeteksi (risiko kebocoran)",
+      "temuan": {
+        "nik": "NIK",
+        "no_hp": "No HP",
+        "email": "Email"
+      }
+    },
+    {
+      "pesan": "Setelah anonimisasi",
+      "pii_tersisa": []
+    }
+  ]
+}
